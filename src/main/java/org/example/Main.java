@@ -7,7 +7,7 @@ public class Main {
        System.out.println("Hello world!");
 
        Student stud1= new Student("Kamila","Tanyrbergenova" );
-       //stud1.lastname="Tanyrbergenova";
+       stud1.lastname="Tanyrbergenova Islyamovna";
        //stud1.firstname="Kamila";
 
        System.out.println(stud1.toString());
